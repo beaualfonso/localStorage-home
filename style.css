@@ -8,16 +8,18 @@ body{
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    background-color: rgba(255, 255, 255, 0.7);
+    background-color: rgba(255, 255, 255, 0.5);
     height: 70px;
     width: 100%;
-    border: 2px solid black;
+    border: 3px solid black;
+    position: fixed;
 }
 
 #header-head{
     font-family:'Courier New', Courier, monospace;
     color: rgb(0, 0, 0);
     font-weight: bold;
+    font-family: "shootingStar";
 }
 
 #main-content{
@@ -25,13 +27,85 @@ body{
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    padding-top: 80px;
 }
+
+#top-row{
+    display: flex;
+    flex-direction: row;
+    margin-top: 15px;
+    gap: 20px;
+    max-width: 80%;
+}
+
+#visit-counter{
+    background-color: lightcyan;
+    width: 450px;
+    height: 150px;
+    border-radius: 40px;
+    border: 4px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "shootingStar";
+    transition: 0.5s ease;
+}
+
+#visit-head{
+    text-align: center;
+    margin-bottom: 0;
+    margin-top: 15px;
+}
+
+#visit-count{
+    font-size: 50px;
+    margin: 0;
+    margin-top: 0;
+}
+
 
 #time-day{
     background-color: lightcyan;
-    width: 80%;
-    height: 100px;
-    border-radius: 20px;
-    border: 2px solid black;
-    margin-top: 20px;
+    width: 600px;
+    height: 250px;
+    border-radius: 60px;
+    border: 4px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    transition: 0.5s ease;
+}
+
+#day-week{
+    margin-top: 40px;
+    font-family: "shootingStar";
+    font-size: 50px;
+    margin-bottom: 0;
+}
+
+#time{
+    margin-top: 10px;
+    font-size: 40px;
+    font-family: "shootingStar";
+    margin-bottom: 0;
+}
+
+#date{
+    font-family: "shootingStar";
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+@font-face {
+    font-family: "shootingStar";
+    src: url("font/Retro\ Floral.ttf");
+}
+
+#visit-counter:hover,
+#time-day:hover{
+    transform: scale(1.1);
+    transition: 0.5s ease;
 }
